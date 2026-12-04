@@ -835,8 +835,8 @@ p { margin: 0 0 1rem; }
   width: 75%;
   height: auto;
   margin: -7.8rem 0 0 auto;
-  opacity: 0.68;
-  filter: saturate(0.8);
+  opacity: 0.86;
+  filter: saturate(0.92);
   pointer-events: none;
 }
 
