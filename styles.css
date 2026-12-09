@@ -215,13 +215,14 @@ p { margin: 0 0 1rem; }
 
 @media (max-width: 1200px) and (min-width: 901px) {
   .hero-copy {
-    width: 45%;
+    width: 48%;
     padding: 4.5% 2% 2.5% 4.5%;
   }
 
   .hero-logo-link { margin-bottom: 0.65rem; }
 
-  .hero-logo { width: clamp(160px, 18vw, 220px); }
+  /* Laptop / mid-width: larger than the old 220px cap, still short of wide desktop 520 */
+  .hero-logo { width: clamp(240px, 32vw, 400px); }
 
   .hero h1 { font-size: clamp(1.65rem, 2.6vw, 2.35rem); margin-bottom: 0.25em; }
 
