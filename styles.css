@@ -792,38 +792,69 @@ p { margin: 0 0 1rem; }
 .book-form {
   position: relative;
   display: grid;
-  gap: 0.9rem;
+  gap: 1.05rem;
+  padding: 1.6rem 1.5rem 1.5rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
 }
 
 .book-form label {
   display: grid;
-  gap: 0.35rem;
-  font-size: 0.92rem;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #f6d5e0;
 }
 
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.8rem;
+  gap: 0.9rem;
 }
 
 .book-form input,
 .book-form textarea {
   width: 100%;
-  border: 0;
-  border-radius: 2px;
-  padding: 0.75rem 0.85rem;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
   font: inherit;
+  font-size: 1rem;
+  letter-spacing: normal;
+  text-transform: none;
   color: var(--ink);
-  background: var(--white);
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(92, 35, 64, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.book-form textarea { resize: vertical; min-height: 140px; }
+.book-form input::placeholder,
+.book-form textarea::placeholder {
+  color: #9a7a86;
+}
+
+.book-form input:hover,
+.book-form textarea:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.book-form input:focus,
+.book-form textarea:focus {
+  outline: none;
+  border-color: var(--berry);
+  box-shadow: 0 0 0 3px rgba(176, 32, 80, 0.28);
+}
+
+.book-form textarea { resize: vertical; min-height: 150px; line-height: 1.5; }
 
 .book-form button {
   justify-self: start;
+  margin-top: 0.25rem;
   border: 0;
-  border-radius: 2px;
+  border-radius: 6px;
   background: var(--berry);
   color: #fff;
   font: inherit;
@@ -831,14 +862,40 @@ p { margin: 0 0 1rem; }
   font-weight: 600;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 0.85rem 1.6rem;
+  padding: 0.95rem 1.75rem;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(176, 32, 80, 0.3);
+  box-shadow: 0 4px 14px rgba(176, 32, 80, 0.35);
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.book-form button:hover { background: var(--berry-deep); }
+.book-form button:hover {
+  background: var(--berry-deep);
+  transform: translateY(-1px);
+}
 
-.book-side { padding-top: 0.2rem; }
+.book-form button:focus-visible {
+  outline: 3px solid #e7a0b8;
+  outline-offset: 3px;
+}
+
+.book-side {
+  padding: 1.5rem 1.4rem 1.4rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+}
+
+.book-side .quiet { margin: 0 0 1rem; line-height: 1.55; }
+
+.book-side .social-link-light {
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.book-side .social-link-light:hover {
+  background: #fff;
+  color: var(--berry);
+}
 
 .book-ribbon {
   display: block;
